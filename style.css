@@ -1,0 +1,19 @@
+
+table {height: 100vh;
+width: 100%;
+table-layout: fixed}
+td {border: 4px, solid, black;
+word-break: break-word}
+td:empty {border: 2px, solid, white}
+td.vazio {border: 2px, solid, white}
+td.naometais {background-color:#b3d769}
+td.gasesnobres {background-color:#6cafde}
+td.metaisalcalinos {background-color:#f4ca62}
+td.metaisalcalinosterrosos {background-color:#f2e35e}
+td.semimetais {background-color:#75c4bb}
+td.halogenios {background-color:#abdef4}
+td.outrosmetais {background-color:#a4c5d2}
+td.metaisdetransicao {background-color:#f4afb2}
+td.lantanideos {background-color:#9ad5e1}
+td.actinideos {background-color:#debfd9}
+td:hover{transform: scale(1.3);transition: 0.5s;box-shadow: 0 0 80px black;}
